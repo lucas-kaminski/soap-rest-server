@@ -1,5 +1,6 @@
 # express-soap-rest-server-example
-Um servidor simples desenvolvido como exemplo da utilização do pacote "express" junto ao pacote "soap".
+
+A comprehensive Node.js server application demonstrating dual-protocol web service architecture. This project showcases how to build a single server that supports both REST and SOAP communication patterns using Express.js and the SOAP library. Built as a learning resource for understanding web service protocols, it provides practical examples of implementing user management and address lookup services across both architectural patterns.
 
 # Introdução
 Com o intuito de me integrar às ferramentas utilizadas durante o estágio, desenvolvi um servidor que tenha aporte tanto para comunicação em padrão REST quando padrão SOAP, escolhendo utilizar o pacote express devido a prévia experiência. Não sendo um especialista em nenhum dos assuntos abordados, espero fazer com que esse repositório seja uma ferramenta para aqueles que buscam entender melhor tais conceitos, principalmente no que tange ao padrão SOAP, devido a sua pouca quantidade de exemplos e estudos de caso,por exemplo, o repositório que me inspiro foi feito há 5 anos atrás. 
